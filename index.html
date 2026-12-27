@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiến Lên Miền Nam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Thanh tiêu đề & trạng thái -->
+        <header class="top-bar">
+            <h1>Tiến Lên Miền Nam</h1>
+            <div id="status-message" class="status-message">Nhấn "Ván mới" để bắt đầu</div>
+            <button id="btn-new-game" class="btn btn-primary">Ván mới</button>
+        </header>
+
+        <!-- Bàn chơi -->
+        <main class="table">
+            <!-- Bot 2 (Trên) -->
+            <div class="player bot bot-top" id="player-2">
+                <div class="player-info">
+                    <span class="name">Bot 2</span>
+                    <span class="card-count" id="count-2">0 lá</span>
+                </div>
+                <div class="hand-back" id="hand-2"></div>
+            </div>
+
+            <!-- Bot 3 (Trái) -->
+            <div class="player bot bot-left" id="player-3">
+                <div class="player-info">
+                    <span class="name">Bot 3</span>
+                    <span class="card-count" id="count-3">0 lá</span>
+                </div>
+                <div class="hand-back" id="hand-3"></div>
+            </div>
+
+            <!-- Khu vực bài đánh ra ở giữa -->
+            <div class="center-area">
+                <div id="played-by" class="played-by"></div>
+                <div id="table-cards" class="table-cards"></div>
+            </div>
+
+            <!-- Bot 1 (Phải) -->
+            <div class="player bot bot-right" id="player-1">
+                <div class="player-info">
+                    <span class="name">Bot 1</span>
+                    <span class="card-count" id="count-1">0 lá</span>
+                </div>
+                <div class="hand-back" id="hand-1"></div>
+            </div>
+
+            <!-- Người chơi (Dưới) -->
+            <div class="player human" id="player-0">
+                <div class="player-info">
+                    <span class="name">Bạn</span>
+                    <span class="card-count" id="count-0">0 lá</span>
+                </div>
+                <div class="hand" id="hand-0"></div>
+                <div class="controls">
+                    <button id="btn-sort" class="btn btn-secondary">Sắp xếp</button>
+                    <button id="btn-hint" class="btn btn-secondary">Gợi ý</button>
+                    <button id="btn-pass" class="btn btn-danger" disabled>Bỏ lượt</button>
+                    <button id="btn-play" class="btn btn-success" disabled>Đánh bài</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
